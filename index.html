@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV. Putra Miyoko Sejahtera - Solusi Pengujian Kendaraan Bermotor</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="CV. Putra Miyoko Sejahtera adalah spesialis pengadaan, perbaikan, kalibrasi, dan modernisasi alat uji KIR standar nasional di Salatiga, Jawa Tengah.">
+    <meta name="keywords" content="Alat Uji Kendaraan Bermotor, KIR, Kalibrasi, Brake Tester, Speedometer Tester, Salatiga, Jawa Tengah, Dinas Perhubungan, Pengujian Kendaraan">
+    <meta name="author" content="CV. Putra Miyoko Sejahtera">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            50: '#f0f4f8',
+                            100: '#d9e2ec',
+                            200: '#bcccdc',
+                            300: '#9fb3c8',
+                            400: '#829ab1',
+                            500: '#627d98',
+                            600: '#486581',
+                            700: '#334e68',
+                            800: '#243b53',
+                            900: '#0a192f', // Deepened Primary Navy
+                        },
+                        industrial: {
+                            gray: '#4a5568',
+                            light: '#e2e8f0',
+                        },
+                        accent: {
+                            orange: '#ed8936',
+                            yellow: '#ecc94b',
+                            glow: 'rgba(237, 137, 54, 0.5)'
+                        }
+                    },
+                    backgroundImage: {
+                        'hero-gradient': "linear-gradient(to right bottom, rgba(10, 25, 47, 0.95), rgba(16, 42, 67, 0.85))",
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Extreme Enhancements: Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a192f;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #486581;
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ed8936;
+        }
+
+        /* Preloader */
+        #preloader {
+            position: fixed;
+            inset: 0;
+            background: #0a192f;
+            z-index: 9999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: opacity 0.8s cubic-bezier(0.65, 0, 0.35, 1), visibility 0.8s;
+        }
+        .loader-core {
+            width: 50px;
+            height: 50px;
+            border: 3px solid transparent;
+            border-top-color: #ed8936;
+            border-right-color: #ed8936;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        .loader-core::before {
+            content: '';
+            position: absolute;
+            top: 5px; left: 5px; right: 5px; bottom: 5px;
+            border: 3px solid transparent;
+            border-top-color: #ecc94b;
+            border-radius: 50%;
+            animation: spin 2s linear infinite reverse;
+        }
+
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+
+        /* Advanced Glassmorphism */
+        .glass-nav {
+            background: rgba(10, 25, 47, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        .section-padding { padding-top: 7rem; padding-bottom: 7rem; }
+        
+        .input-focus:focus {
+            outline: none;
+            box-shadow: 0 0 15px rgba(237, 137, 54, 0.3);
+            border-color: #ed8936;
+        }
+        
+        /* High-Performance Hardware-Accelerated Reveal Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px) scale(0.98);
+            transition: opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1), 
+                        transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+            will-change: opacity, transform;
+        }
+        .reveal-left {
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: all 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+        .reveal-right {
+            opacity: 0;
+            transform: translateX(50px);
+            transition: all 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+        .reveal.active, .reveal-left.active, .reveal-right.active {
+            opacity: 1;
+            transform: translate(0) scale(1);
+        }
+
+        /* 3D Card Hover Effects */
+        .card-3d {
+            transition: transform 0.1s;
+            transform-style: preserve-3d;
+            perspective: 1000px;
+        }
+        
+        /* Floating Animation */
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        /* Glow Buttons */
+        .btn-glow {
+            position: relative;
+        }
+        .btn-glow::after {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            background: linear-gradient(45deg, #ed8936, #ecc94b, #ed8936);
+            z-index: -1;
+            filter: blur(10px);
+            opacity: 0;
+            transition: opacity 0.3s;
+            border-radius: inherit;
+        }
+        .btn-glow:hover::after { opacity: 0.7; }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased selection:bg-accent-orange selection:text-white bg-slate-50 overflow-x-hidden">
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="relative flex flex-col items-center">
+            <div class="loader-core mb-4"></div>
+            <div class="text-accent-orange font-mono text-sm tracking-[0.3em] uppercase">Inisiasi Sistem...</div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header id="navbar" class="fixed w-full z-50 transition-all duration-500 bg-transparent py-5 border-b border-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <a href="#beranda" class="text-2xl font-bold text-white tracking-tight flex items-center gap-3 group">
+                        <div class="w-10 h-10 bg-gradient-to-br from-accent-orange to-accent-yellow rounded flex items-center justify-center text-navy-900 group-hover:scale-110 transition-transform duration-300 shadow-[0_0_15px_rgba(237,137,54,0.4)]">
+                            <i class="fa-solid fa-industry text-xl"></i>
+                        </div>
+                        <span class="hidden sm:block">Putra Miyoko <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent-orange to-accent-yellow">Sejahtera</span></span>
+                        <span class="block sm:hidden">PMS</span>
+                    </a>
+                </div>
+
+                <nav class="hidden md:flex space-x-10">
+                    <a href="#beranda" class="nav-link relative text-gray-300 hover:text-white font-medium text-sm uppercase tracking-widest transition-colors duration-200">
+                        Beranda
+                        <span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-accent-orange transition-all duration-300"></span>
+                    </a>
+                    <a href="#tentang" class="nav-link relative text-gray-300 hover:text-white font-medium text-sm uppercase tracking-widest transition-colors duration-200">
+                        Tentang Kami
+                        <span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-accent-orange transition-all duration-300"></span>
+                    </a>
+                    <a href="#layanan" class="nav-link relative text-gray-300 hover:text-white font-medium text-sm uppercase tracking-widest transition-colors duration-200">
+                        Layanan
+                        <span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-accent-orange transition-all duration-300"></span>
+                    </a>
+                    <a href="#kontak" class="nav-link relative text-gray-300 hover:text-white font-medium text-sm uppercase tracking-widest transition-colors duration-200">
+                        Kontak
+                        <span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-accent-orange transition-all duration-300"></span>
+                    </a>
+                </nav>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-white focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-navy-900/95 backdrop-blur-md shadow-2xl border-t border-navy-800 transition-all duration-300">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="#beranda" class="mobile-link block px-3 py-4 border-b border-navy-800 text-sm tracking-widest uppercase text-gray-300 hover:text-accent-orange transition-colors">Beranda</a>
+                <a href="#tentang" class="mobile-link block px-3 py-4 border-b border-navy-800 text-sm tracking-widest uppercase text-gray-300 hover:text-accent-orange transition-colors">Tentang Kami</a>
+                <a href="#layanan" class="mobile-link block px-3 py-4 border-b border-navy-800 text-sm tracking-widest uppercase text-gray-300 hover:text-accent-orange transition-colors">Layanan</a>
+                <a href="#kontak" class="mobile-link block px-3 py-4 text-sm tracking-widest uppercase text-gray-300 hover:text-accent-orange transition-colors">Kontak</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Extreme Hero Section with Procedural Canvas -->
+    <section id="beranda" class="relative h-screen flex items-center justify-center overflow-hidden bg-navy-900">
+        <!-- Canvas Background for Algorithmic Particle Network -->
+        <canvas id="hero-canvas" class="absolute inset-0 z-0 opacity-60 pointer-events-none"></canvas>
+        
+        <!-- Photographic Overlay -->
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1470&q=80')] bg-cover bg-center bg-fixed opacity-20 mix-blend-luminosity z-0"></div>
+        <div class="absolute inset-0 bg-hero-gradient z-0"></div>
+        
+        <div class="relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto mt-20">
+            <div class="inline-block mb-6 px-5 py-2 rounded-full border border-accent-orange/40 bg-navy-900/50 backdrop-blur-md reveal shadow-[0_0_20px_rgba(237,137,54,0.15)]">
+                <span class="text-accent-orange font-mono text-xs sm:text-sm tracking-[0.2em] uppercase flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-accent-orange animate-pulse"></span>
+                    Sistem Kalibrasi Terintegrasi
+                </span>
+            </div>
+            
+            <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold text-white tracking-tight mb-8 leading-tight reveal" style="transition-delay: 150ms;">
+                Solusi Presisi <br class="hidden sm:block"/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent-orange via-accent-yellow to-accent-orange bg-[length:200%_auto] animate-[gradient_3s_linear_infinite]">
+                    Pengujian Kendaraan
+                </span>
+            </h1>
+            
+            <p class="mt-4 text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto mb-12 font-light leading-relaxed reveal" style="transition-delay: 300ms;">
+                Spesialis pengadaan, overhaul, kalibrasi, dan modernisasi alat uji KIR standar nasional. Mewujudkan kepatuhan regulasi dengan akurasi komputasional.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-6 reveal" style="transition-delay: 450ms;">
+                <a href="#kontak" class="btn-glow w-full sm:w-auto px-8 py-4 text-sm font-bold rounded bg-gradient-to-r from-accent-orange to-accent-yellow text-navy-900 uppercase tracking-widest shadow-lg hover:scale-105 transition-transform duration-300">
+                    Mulai Konsultasi
+                </a>
+                <a href="#layanan" class="w-full sm:w-auto px-8 py-4 border border-white/30 text-sm font-bold rounded text-white hover:bg-white/10 hover:border-white uppercase tracking-widest backdrop-blur-sm transition-all duration-300">
+                    Eksplorasi Sistem
+                </a>
+            </div>
+        </div>
+        
+        <!-- Advanced Scroll Indicator -->
+        <div class="absolute bottom-12 left-1/2 transform -translate-x-1/2 flex flex-col items-center z-10 cursor-pointer" onclick="document.getElementById('tentang').scrollIntoView({behavior:'smooth'})">
+            <div class="w-[1px] h-16 bg-white/20 relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-full h-1/2 bg-accent-orange animate-[scrollDrop_2s_ease-in-out_infinite]"></div>
+            </div>
+            <span class="text-[10px] text-gray-400 uppercase tracking-[0.3em] mt-4 font-mono">Scroll</span>
+        </div>
+    </section>
+
+    <!-- Tentang Kami Section -->
+    <section id="tentang" class="section-padding bg-white relative overflow-hidden">
+        <!-- SVG Grid Background -->
+        <div class="absolute inset-0 opacity-[0.02] z-0" style="background-image: radial-gradient(#0a192f 2px, transparent 2px); background-size: 30px 30px;"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                
+                <!-- Text Content -->
+                <div class="lg:col-span-5 order-2 lg:order-1 reveal-left">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-px bg-accent-orange"></div>
+                        <h2 class="text-accent-orange font-mono font-bold uppercase tracking-[0.2em] text-xs">Profil Korporasi</h2>
+                    </div>
+                    
+                    <h3 class="text-3xl md:text-5xl font-extrabold text-navy-900 mb-8 leading-tight">
+                        Kalibrasi <span class="text-transparent bg-clip-text bg-gradient-to-r from-navy-900 to-accent-orange">Tingkat Tinggi</span>
+                    </h3>
+                    
+                    <div class="text-industrial-gray leading-relaxed mb-8 space-y-4 font-light text-lg">
+                        <p>
+                            <strong>CV. Putra Miyoko Sejahtera</strong> mendedikasikan keahlian komputasional dan teknikal untuk infrastruktur Alat Uji Kendaraan Bermotor (KIR) di Indonesia. 
+                        </p>
+                        <p>
+                            Melalui pendekatan rekayasa mekanik dan integrasi sistem digital, kami merekalibrasi arsitektur pengujian—dari Brake Tester hingga Emisi—mencapai deviasi error mendekati nol (0.01% toleransi ukur).
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 border-l-2 border-accent-orange p-6 relative">
+                        <i class="fa-solid fa-quote-left text-4xl text-slate-200 absolute -top-3 -left-3"></i>
+                        <p class="text-navy-800 font-medium italic relative z-10 text-sm">
+                            "Optimalisasi uptime instrumen uji melalui mitigasi prediktif dan arsitektur hardware berstandar ISO."
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Advanced Image Composition -->
+                <div class="lg:col-span-7 order-1 lg:order-2 relative reveal-right">
+                    <div class="relative w-full aspect-[4/3] animate-float">
+                        <!-- Main Frame -->
+                        <div class="absolute inset-4 bg-navy-900 rounded-lg overflow-hidden shadow-2xl z-10 transform transition-transform duration-700 hover:scale-[1.02]">
+                            <img src="https://images.unsplash.com/photo-1580982333068-07d4715fbaeb?auto=format&fit=crop&w=1000&q=80" alt="Fasilitas Pengujian" class="w-full h-full object-cover opacity-80 mix-blend-lighten">
+                        </div>
+                        
+                        <!-- Abstract Geometric Accents -->
+                        <div class="absolute top-0 right-0 w-32 h-32 border-t-2 border-r-2 border-accent-orange z-20"></div>
+                        <div class="absolute bottom-0 left-0 w-32 h-32 border-b-2 border-l-2 border-accent-orange z-20"></div>
+                        
+                        <!-- Data Overlay Widget -->
+                        <div class="absolute bottom-10 -left-6 bg-white/90 backdrop-blur p-5 rounded shadow-2xl z-30 border border-slate-100 flex items-center gap-5 transform hover:-translate-y-2 transition-transform">
+                            <div class="relative w-14 h-14 rounded-full bg-navy-50 flex items-center justify-center">
+                                <svg class="absolute inset-0 w-full h-full -rotate-90" viewBox="0 0 36 36">
+                                    <path class="text-slate-200" stroke-width="3" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                    <path class="text-accent-orange animate-[dash_2s_ease-out_forwards]" stroke-dasharray="99.9, 100" stroke-width="3" stroke-linecap="round" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                </svg>
+                                <span class="font-bold text-navy-900 text-sm absolute">99%</span>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-400 font-mono tracking-widest uppercase mb-1">Akurasi Sistem</p>
+                                <p class="text-navy-900 font-bold">Terkalibrasi Sempurna</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan Unggulan Section with 3D Physics Cards -->
+    <section id="layanan" class="section-padding bg-slate-50 relative border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="text-center max-w-3xl mx-auto mb-20 reveal">
+                <div class="inline-flex items-center justify-center gap-4 mb-4">
+                    <span class="w-12 h-px bg-accent-orange"></span>
+                    <span class="text-accent-orange font-mono font-bold uppercase tracking-[0.2em] text-xs">Modul Layanan</span>
+                    <span class="w-12 h-px bg-accent-orange"></span>
+                </div>
+                <h3 class="text-4xl md:text-5xl font-extrabold text-navy-900 mb-6 tracking-tight">Topologi Layanan Teknis</h3>
+                <p class="text-industrial-gray text-lg font-light">Pendekatan komprehensif life-cycle management untuk hardware pengujian bermotor, memastikan integritas data dan daya tahan mekanik.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Card 1 -->
+                <div class="card-3d bg-white rounded-xl p-8 shadow-[0_10px_30px_rgba(0,0,0,0.05)] border border-slate-100 relative overflow-hidden group reveal" style="transition-delay: 100ms;">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-accent-orange/5 rounded-bl-full -z-10 group-hover:bg-accent-orange/10 transition-colors"></div>
+                    <div class="w-14 h-14 bg-navy-900 rounded-lg flex items-center justify-center mb-8 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-accent-orange transform translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
+                        <i class="fa-solid fa-microscope text-2xl text-white relative z-10"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy-900 mb-4 group-hover:text-accent-orange transition-colors">Kalibrasi Presisi</h4>
+                    <p class="text-industrial-gray leading-relaxed text-sm font-light">
+                        Prosedur tuning algoritmik dan mekanik untuk menyelaraskan output sensor dengan standar ukur absolut nasional.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card-3d bg-white rounded-xl p-8 shadow-[0_10px_30px_rgba(0,0,0,0.05)] border border-slate-100 relative overflow-hidden group reveal" style="transition-delay: 200ms;">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-accent-orange/5 rounded-bl-full -z-10 group-hover:bg-accent-orange/10 transition-colors"></div>
+                    <div class="w-14 h-14 bg-navy-900 rounded-lg flex items-center justify-center mb-8 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-accent-orange transform translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
+                        <i class="fa-solid fa-cogs text-2xl text-white relative z-10"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy-900 mb-4 group-hover:text-accent-orange transition-colors">Overhaul Mekanikal</h4>
+                    <p class="text-industrial-gray leading-relaxed text-sm font-light">
+                        Restorasi tingkat komponen pada roller brake tester dan joint play detector meminimalisir friksi non-linear.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card-3d bg-white rounded-xl p-8 shadow-[0_10px_30px_rgba(0,0,0,0.05)] border border-slate-100 relative overflow-hidden group reveal" style="transition-delay: 300ms;">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-accent-orange/5 rounded-bl-full -z-10 group-hover:bg-accent-orange/10 transition-colors"></div>
+                    <div class="w-14 h-14 bg-navy-900 rounded-lg flex items-center justify-center mb-8 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-accent-orange transform translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
+                        <i class="fa-solid fa-network-wired text-2xl text-white relative z-10"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy-900 mb-4 group-hover:text-accent-orange transition-colors">Digitalisasi Sistem</h4>
+                    <p class="text-industrial-gray leading-relaxed text-sm font-light">
+                        Migrasi panel analog menuju arsitektur antarmuka digital berbasis mikrokontroler dengan logging data terpusat.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card-3d bg-white rounded-xl p-8 shadow-[0_10px_30px_rgba(0,0,0,0.05)] border border-slate-100 relative overflow-hidden group reveal" style="transition-delay: 400ms;">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-accent-orange/5 rounded-bl-full -z-10 group-hover:bg-accent-orange/10 transition-colors"></div>
+                    <div class="w-14 h-14 bg-navy-900 rounded-lg flex items-center justify-center mb-8 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-accent-orange transform translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
+                        <i class="fa-solid fa-microchip text-2xl text-white relative z-10"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy-900 mb-4 group-hover:text-accent-orange transition-colors">Suku Cadang OEM</h4>
+                    <p class="text-industrial-gray leading-relaxed text-sm font-light">
+                        Pengadaan load cell, sensor optik, dan modul elektronik original spesifikasi industri (Industrial Grade).
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak & CTA Section -->
+    <section id="kontak" class="relative bg-navy-900 pt-24 pb-0 overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1470&q=80')] bg-cover bg-center mix-blend-overlay opacity-10"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-0 bg-white rounded-t-3xl shadow-2xl overflow-hidden mt-10">
+                
+                <!-- Computational Info Panel -->
+                <div class="bg-navy-900 text-white p-12 lg:p-16 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-accent-orange opacity-10 blur-3xl rounded-full"></div>
+                    
+                    <h3 class="text-3xl font-extrabold mb-4">Inisiasi Komunikasi <span class="text-accent-orange">Teknis</span></h3>
+                    <p class="text-gray-400 font-light mb-12 text-lg">Parameter operasional Anda adalah prioritas matriks kami. Hubungi command center kami untuk eskalasi isu hardware/software.</p>
+                    
+                    <div class="space-y-8">
+                        <div class="flex gap-6 group">
+                            <div class="w-14 h-14 rounded border border-white/10 flex items-center justify-center text-accent-orange group-hover:bg-accent-orange group-hover:text-navy-900 transition-all duration-300">
+                                <i class="fa-solid fa-map-location-dot text-xl"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-mono text-sm tracking-widest uppercase text-gray-500 mb-2">Koordinat Kantor Pusat</h5>
+                                <p class="text-white font-light leading-relaxed">Jl. Pramuka No. 24 A, Kel. Salatiga,<br>Kec. Sidorejo, Kota Salatiga, Jateng 50711</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-6 group">
+                            <div class="w-14 h-14 rounded border border-white/10 flex items-center justify-center text-accent-orange group-hover:bg-accent-orange group-hover:text-navy-900 transition-all duration-300">
+                                <i class="fa-solid fa-satellite-dish text-xl"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-mono text-sm tracking-widest uppercase text-gray-500 mb-2">Jalur Komunikasi</h5>
+                                <p class="text-white font-mono text-lg">+62 812-XXXX-XXXX</p>
+                                <a href="mailto:info@putramiyoko.com" class="text-accent-orange hover:text-white transition-colors text-sm font-light">info@putramiyoko.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- UI Form Component -->
+                <div class="p-12 lg:p-16 bg-white">
+                    <form id="contactForm" class="space-y-6">
+                        <div class="space-y-2">
+                            <label class="font-mono text-xs tracking-widest uppercase text-gray-500">Identitas / Instansi</label>
+                            <input type="text" required class="w-full px-0 py-3 bg-transparent border-0 border-b-2 border-slate-200 text-navy-900 focus:ring-0 focus:border-accent-orange transition-colors placeholder-gray-300 font-light text-lg" placeholder="Masukkan nama entitas...">
+                        </div>
+                        
+                        <div class="space-y-2">
+                            <label class="font-mono text-xs tracking-widest uppercase text-gray-500">Node Email</label>
+                            <input type="email" required class="w-full px-0 py-3 bg-transparent border-0 border-b-2 border-slate-200 text-navy-900 focus:ring-0 focus:border-accent-orange transition-colors placeholder-gray-300 font-light text-lg" placeholder="email@domain.com">
+                        </div>
+                        
+                        <div class="space-y-2">
+                            <label class="font-mono text-xs tracking-widest uppercase text-gray-500">Kategori Diagnosis</label>
+                            <select class="w-full px-0 py-3 bg-transparent border-0 border-b-2 border-slate-200 text-navy-900 focus:ring-0 focus:border-accent-orange transition-colors font-light text-lg cursor-pointer">
+                                <option>Pengadaan Modul Baru</option>
+                                <option>Kalibrasi & Sertifikasi</option>
+                                <option>Maintenance Darurat</option>
+                                <option>Upgrade UI/UX Sistem</option>
+                            </select>
+                        </div>
+                        
+                        <div class="space-y-2 pb-6">
+                            <label class="font-mono text-xs tracking-widest uppercase text-gray-500">Parameter Masalah</label>
+                            <textarea rows="3" required class="w-full px-0 py-3 bg-transparent border-0 border-b-2 border-slate-200 text-navy-900 focus:ring-0 focus:border-accent-orange transition-colors placeholder-gray-300 font-light resize-none text-lg" placeholder="Definisikan anomali teknis..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-navy-900 text-white font-bold py-5 rounded shadow-[0_10px_20px_rgba(10,25,47,0.2)] hover:bg-accent-orange hover:shadow-[0_10px_20px_rgba(237,137,54,0.3)] transition-all duration-300 flex items-center justify-center gap-3 uppercase tracking-widest text-sm">
+                            <span>Transmisikan Data</span>
+                            <i class="fa-solid fa-arrow-right-long"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-900 pt-16 pb-8 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6 border-b border-white/10 pb-8 mb-8">
+                <div class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 bg-accent-orange rounded flex items-center justify-center text-navy-900">
+                        <i class="fa-solid fa-industry"></i>
+                    </div>
+                    <span class="text-xl font-bold text-white tracking-tight">Putra Miyoko Sejahtera</span>
+                </div>
+                
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-gray-400 hover:text-white hover:border-accent-orange transition-all"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-gray-400 hover:text-white hover:border-accent-orange transition-all"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-mono tracking-widest text-gray-500 uppercase">
+                <p>&copy; <span id="year"></span> CV. PMS. All Systems Operational.</p>
+                <p>Salatiga - Central Java</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CSS Keyframes for specific animations -->
+    <style>
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        @keyframes scrollDrop {
+            0% { transform: translateY(-100%); }
+            100% { transform: translateY(200%); }
+        }
+        @keyframes dash {
+            to { stroke-dasharray: 100, 100; }
+        }
+    </style>
+
+    <!-- Computational Core (JavaScript) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // 1. Preloader Logic
+            window.addEventListener('load', () => {
+                const preloader = document.getElementById('preloader');
+                setTimeout(() => {
+                    preloader.style.opacity = '0';
+                    preloader.style.visibility = 'hidden';
+                }, 500); // Slight delay to ensure smooth rendering
+            });
+
+            // 2. Procedural Canvas Particle Network (The Math Element)
+            const initCanvas = () => {
+                const canvas = document.getElementById('hero-canvas');
+                if(!canvas) return;
+                const ctx = canvas.getContext('2d');
+                let width, height;
+                let particles = [];
+                
+                const resize = () => {
+                    width = canvas.width = canvas.offsetWidth;
+                    height = canvas.height = canvas.offsetHeight;
+                };
+                window.addEventListener('resize', resize);
+                resize();
+
+                const mouse = { x: null, y: null, radius: 150 };
+                canvas.addEventListener('mousemove', (e) => {
+                    const rect = canvas.getBoundingClientRect();
+                    mouse.x = e.clientX - rect.left;
+                    mouse.y = e.clientY - rect.top;
+                });
+                canvas.addEventListener('mouseleave', () => {
+                    mouse.x = null; mouse.y = null;
+                });
+
+                class Particle {
+                    constructor() {
+                        this.x = Math.random() * width;
+                        this.y = Math.random() * height;
+                        this.vx = (Math.random() - 0.5) * 0.5; // velocity x
+                        this.vy = (Math.random() - 0.5) * 0.5; // velocity y
+                        this.baseRadius = Math.random() * 2 + 1;
+                    }
+                    update() {
+                        // Kinematics: P(t+1) = P(t) + V(t)
+                        this.x += this.vx;
+                        this.y += this.vy;
+
+                        // Wall collisions
+                        if(this.x < 0 || this.x > width) this.vx *= -1;
+                        if(this.y < 0 || this.y > height) this.vy *= -1;
+
+                        // Interactive Repulsion Vector Field
+                        if(mouse.x != null) {
+                            let dx = mouse.x - this.x;
+                            let dy = mouse.y - this.y;
+                            let distance = Math.sqrt(dx*dx + dy*dy);
+                            if(distance < mouse.radius) {
+                                // Inverse relation force applied to velocity
+                                const forceDirectionX = dx / distance;
+                                const forceDirectionY = dy / distance;
+                                const force = (mouse.radius - distance) / mouse.radius;
+                                this.x -= forceDirectionX * force * 2;
+                                this.y -= forceDirectionY * force * 2;
+                            }
+                        }
+                    }
+                    draw() {
+                        ctx.beginPath();
+                        ctx.arc(this.x, this.y, this.baseRadius, 0, Math.PI * 2);
+                        ctx.fillStyle = 'rgba(237, 137, 54, 0.5)'; // Accent Orange
+                        ctx.fill();
+                    }
+                }
+
+                const initParticles = () => {
+                    particles = [];
+                    let numNodes = (width * height) / 15000; // Density
+                    if(numNodes > 100) numNodes = 100; // Cap at O(100^2) for 60FPS
+                    for(let i=0; i<numNodes; i++) particles.push(new Particle());
+                };
+                initParticles();
+
+                const animate = () => {
+                    ctx.clearRect(0, 0, width, height);
+                    
+                    // Update & Draw nodes
+                    for(let i=0; i<particles.length; i++) {
+                        particles[i].update();
+                        particles[i].draw();
+                        
+                        // Distance check & line drawing
+                        for(let j=i+1; j<particles.length; j++) {
+                            const dx = particles[i].x - particles[j].x;
+                            const dy = particles[i].y - particles[j].y;
+                            const distance = Math.sqrt(dx*dx + dy*dy); // Euclidean dist
+                            
+                            if(distance < 120) {
+                                ctx.beginPath();
+                                ctx.strokeStyle = `rgba(237, 137, 54, ${1 - distance/120})`;
+                                ctx.lineWidth = 0.5;
+                                ctx.moveTo(particles[i].x, particles[i].y);
+                                ctx.lineTo(particles[j].x, particles[j].y);
+                                ctx.stroke();
+                            }
+                        }
+                    }
+                    requestAnimationFrame(animate);
+                };
+                animate();
+            };
+            initCanvas();
+
+            // 3. 3D Card Physics (Vanilla JS Tilt)
+            const cards = document.querySelectorAll('.card-3d');
+            cards.forEach(card => {
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+                    const rotateX = ((y - centerY) / centerY) * -10; // Max 10deg
+                    const rotateY = ((x - centerX) / centerX) * 10;
+                    
+                    card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
+                });
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)`;
+                });
+            });
+
+            // 4. Mobile Menu & Navbar Logic
+            const btn = document.getElementById('mobile-menu-button');
+            const menu = document.getElementById('mobile-menu');
+            const navbar = document.getElementById('navbar');
+
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+                const icon = btn.querySelector('i');
+                icon.classList.toggle('fa-bars');
+                icon.classList.toggle('fa-xmark');
+            });
+
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('glass-nav', 'py-3');
+                    navbar.classList.remove('bg-transparent', 'py-5', 'border-transparent');
+                } else {
+                    navbar.classList.remove('glass-nav', 'py-3');
+                    navbar.classList.add('bg-transparent', 'py-5', 'border-transparent');
+                }
+                
+                // Active link underlining
+                let current = '';
+                document.querySelectorAll('section').forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    if (scrollY >= (sectionTop - 250)) current = section.getAttribute('id');
+                });
+                document.querySelectorAll('.nav-link').forEach(link => {
+                    const span = link.querySelector('span');
+                    if (link.getAttribute('href').includes(current) && current !== '') {
+                        span.style.width = '100%';
+                        link.classList.add('text-white');
+                    } else {
+                        span.style.width = '0';
+                        link.classList.remove('text-white');
+                    }
+                });
+            });
+
+            // 5. High-Performance Intersection Observer for Reveal Animations
+            const observerOptions = { root: null, rootMargin: '0px', threshold: 0.15 };
+            const observer = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        obs.unobserve(entry.target); // Run once
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => observer.observe(el));
+
+            // 6. Form Handing Mockup
+            const form = document.getElementById('contactForm');
+            if(form) {
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const btn = form.querySelector('button');
+                    const originalHTML = btn.innerHTML;
+                    btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Komputasi...';
+                    setTimeout(() => {
+                        btn.innerHTML = '<i class="fa-solid fa-check"></i> Transmisi Berhasil';
+                        btn.classList.replace('bg-navy-900', 'bg-green-600');
+                        setTimeout(() => {
+                            btn.innerHTML = originalHTML;
+                            btn.classList.replace('bg-green-600', 'bg-navy-900');
+                            form.reset();
+                        }, 3000);
+                    }, 1500);
+                });
+            }
+
+            document.getElementById('year').textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+</html>
